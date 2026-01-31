@@ -1,0 +1,12 @@
+# Ignorar a pasta de saída de dados (Pesada)
+data_lake/
+
+# Ignorar arquivos temporários do Python e Spark
+__pycache__/
+*.pyc
+derby.log
+metastore_db/
+
+# Ignorar configurações de IDE
+.vscode/
+.idea/
